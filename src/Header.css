@@ -1,0 +1,171 @@
+.dropdown a {
+  text-decoration: none;
+  color: #222;
+  font-size: 16px;
+  font-weight: 500;
+  display: block;
+  padding: 10px 12px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.dropdown a:hover {
+  background: rgba(123, 47, 247, 0.1);
+  color: #7b2ff7;
+  transform: translateX(6px);
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: #0b0b0b;
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  text-decoration: none;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.logo:hover {
+  color: #f107a3;
+}
+
+.nav {
+  display: flex;
+  gap: 30px;
+}
+
+.nav-item {
+  position: relative;
+}
+
+.nav-item span {
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav-item span:hover {
+  color: #f107a3;
+}
+
+.mega-menu {
+  position: absolute;
+  top: 40px;
+  left: 0;
+  width: 520px;
+  background: white;
+  color: black;
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.3);
+  z-index: 999;
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.mega-left {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.mega-left p {
+  margin: 0;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.mega-left p:hover {
+  color: #7b2ff7;
+  transform: translateX(5px);
+}
+
+.view-all {
+  color: #7b2ff7;
+  font-weight: bold;
+}
+
+.mega-right img {
+  width: 250px;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.btn {
+  background: linear-gradient(135deg, #7b2ff7, #f107a3);
+  border: none;
+  color: white;
+  padding: 8px 18px;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  transform: scale(1.1);
+}
+
+@media (max-width: 768px) {
+  .nav {
+    display: none;
+  }
+
+  .header {
+    padding: 15px 20px;
+  }
+}
+
+.menu-link {
+  text-decoration: none;
+  color: #222;
+  font-size: 16px;
+  font-weight: 500;
+  display: block;
+  padding: 10px 12px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.menu-link:hover {
+  background: rgba(123, 47, 247, 0.1);
+  color: #7b2ff7;
+  transform: translateX(6px);
+}
+
+.view-all {
+  text-decoration: none;
+  color: #7b2ff7;
+  font-weight: bold;
+  margin-top: 10px;
+  display: block;
+}
+

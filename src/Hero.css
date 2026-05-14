@@ -1,0 +1,37 @@
+.hero {
+  position: relative;
+  height: 85vh;
+}
+
+.hero img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.overlay {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to top, rgba(0,0,0,0.7), transparent);
+}
+
+.hero-content {
+  position: absolute;
+  bottom: 60px;
+  left: 60px;
+  color: white;
+}
+
+.hero-content h1 {
+  font-size: 60px;
+}
+
+.hero-content button {
+  margin-top: 15px;
+  padding: 12px 25px;
+  background: linear-gradient(45deg, purple, pink);
+  border: none;
+  color: white;
+  border-radius: 8px;
+}
