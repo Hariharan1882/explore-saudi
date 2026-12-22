@@ -1,13 +1,15 @@
 <div align="center">
-  <a href="https://github.com/Hariharan1882/explore-saudi">
-    <img src="https://raw.githubusercontent.com/Hariharan1882/Hariharan1882/main/assets/card-explore-saudi.svg" width="82%" alt="Explore Saudi — Travel Web App" />
-  </a>
-</div>
 
-<p align="center">
-  <a href="https://hariharan1882.github.io"><b>← Back to Full Black &amp; Red Portfolio</b></a> &nbsp;•&nbsp;
-  <a href="https://github.com/Hariharan1882"><b>GitHub Profile</b></a>
-</p>
+# Explore Saudi
+
+**Interactive travel & destination booking web app built with React 19, React Router v7 & modern UI cards.**
+
+![React 19](https://img.shields.io/badge/React-19-0ea5e9?style=for-the-badge&logo=react&logoColor=white)
+![React Router](https://img.shields.io/badge/React_Router-v7-334155?style=for-the-badge&logo=reactrouter&logoColor=38bdf8)
+![CSS3](https://img.shields.io/badge/CSS3-Modern_UI-1e293b?style=for-the-badge&logo=css3&logoColor=38bdf8)
+![Status](https://img.shields.io/badge/Status-Active-10b981?style=for-the-badge)
+
+</div>
 
 ---
 
@@ -35,14 +37,9 @@
 ## Getting Started
 
 ```bash
-# 1. Clone the repository
 git clone https://github.com/Hariharan1882/explore-saudi.git
 cd explore-saudi
-
-# 2. Install dependencies
 npm install
-
-# 3. Start the local dev server
 npm start
 ```
 
